@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "NowPlaying for X",
+  "version": "1.0.0",
+  "description": "ブラウザで再生中の曲を #NowPlaying としてXの投稿画面に入れます",
+  "permissions": [
+    "scripting",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://www.youtube.com/*",
+    "https://open.spotify.com/*",
+    "https://soundcloud.com/*",
+    "https://music.apple.com/*",
+    "https://music.amazon.co.jp/*",
+    "https://music.amazon.com/*",
+    "https://www.nicovideo.jp/*",
+    "https://www.deezer.com/*",
+    "https://tidal.com/*",
+    "https://listen.tidal.com/*",
+    "https://*.bandcamp.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NowPlaying",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options.html",
+  "commands": {
+    "post-nowplaying": {
+      "suggested_key": {
+        "default": "Alt+Shift+N"
+      },
+      "description": "再生中の曲でXの投稿画面を開く"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

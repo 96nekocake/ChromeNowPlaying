@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <title>NowPlaying for X の設定</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="options">
+  <h1>NowPlaying for X</h1>
+
+  <label for="template">投稿テンプレート</label>
+  <textarea id="template" rows="4" spellcheck="false"></textarea>
+  <p class="hint">
+    使える置き換え: <code>{title}</code> 曲名 / <code>{artist}</code> アーティスト /
+    <code>{album}</code> アルバム / <code>{url}</code> 曲のURL / <code>{site}</code> サービス名
+  </p>
+
+  <label for="openMode">投稿画面の開き方</label>
+  <select id="openMode">
+    <option value="window">小さいウィンドウで開く</option>
+    <option value="tab">新しいタブで開く</option>
+  </select>
+
+  <label class="check">
+    <input type="checkbox" id="stripTags" />
+    曲名から (Official Video)・【MV】などを外す
+  </label>
+
+  <div class="row">
+    <button id="save" class="primary">保存</button>
+    <button id="reset" class="secondary">初期値に戻す</button>
+    <span id="status"></span>
+  </div>
+
+  <p class="hint">ショートカットキーは <code>chrome://extensions/shortcuts</code> で変更できます(既定: Alt+Shift+N)。</p>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
