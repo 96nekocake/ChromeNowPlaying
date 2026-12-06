@@ -10,6 +10,8 @@ Chromeで再生中の曲を `#NowPlaying` としてX(旧Twitter)の投稿画面�
 - ショートカット `Alt+Shift+N` で、ポップアップを開かずに直接投稿画面へ
 - 曲名から `(Official Video)` や `【MV】` などを自動で外す
 - YouTube / YouTube Music のURLは `?v=` だけ残して短く
+- ジャケット画像を投稿画面を開くときにクリップボードへコピー(投稿画面で Ctrl+V で貼り付け)。ポップアップのジャケットをクリックしてもコピーできます
+- ローカルIP・localhost・`.local` などのURLは投稿文に入れない(Navidrome / Jellyfin など自宅サーバーで聴いているとき用)
 
 ## 対応サイト
 
@@ -48,4 +50,6 @@ YouTube Music / YouTube / Spotify Web / SoundCloud / Apple Music Web / Amazon Mu
 ## 注意
 
 - Spotify Web はアドレスバーに再生中の曲URLが出ないことが多いため、`{url}` は空になります。
-- 画像(ジャケット)はXの投稿画面に自動添付できません(Webインテントの仕様)。
+- Webインテントの仕様でジャケットを自動添付はできないため、クリップボード経由で貼り付ける方式です。
+- YouTube・ニコニコ動画などの動画サイトではジャケットは使いません。
+- ショートカットキーから開いたときはジャケットはコピーされません(バックグラウンドからはクリップボードに書けないため)。

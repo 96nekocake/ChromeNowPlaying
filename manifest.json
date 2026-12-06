@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "NowPlaying for X",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "ブラウザで再生中の曲を #NowPlaying としてXの投稿画面に入れます",
   "permissions": [
     "scripting",
@@ -20,7 +20,16 @@
     "https://www.deezer.com/*",
     "https://tidal.com/*",
     "https://listen.tidal.com/*",
-    "https://*.bandcamp.com/*"
+    "https://*.bandcamp.com/*",
+    "https://lh3.googleusercontent.com/*",
+    "https://yt3.ggpht.com/*",
+    "https://i.scdn.co/*",
+    "https://*.sndcdn.com/*",
+    "https://*.mzstatic.com/*",
+    "https://m.media-amazon.com/*",
+    "https://*.bcbits.com/*",
+    "https://resources.tidal.com/*",
+    "https://*.dzcdn.net/*"
   ],
   "background": {
     "service_worker": "background.js",

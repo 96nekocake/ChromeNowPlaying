@@ -6,6 +6,7 @@ function fill(s) {
   $("template").value = s.template;
   $("openMode").value = s.openMode;
   $("stripTags").checked = s.stripTags;
+  $("copyArtwork").checked = s.copyArtwork;
 }
 
 function flash(msg) {
@@ -17,7 +18,8 @@ $("save").addEventListener("click", async () => {
   await saveSettings({
     template: $("template").value,
     openMode: $("openMode").value,
-    stripTags: $("stripTags").checked
+    stripTags: $("stripTags").checked,
+    copyArtwork: $("copyArtwork").checked
   });
   flash("保存しました");
 });
